@@ -1,0 +1,92 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.upload-container {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  text-align: center;
+  width: 420px;
+}
+
+.upload-container h2 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.drop-zone {
+  border: 2px dashed #6c63ff;
+  border-radius: 10px;
+  padding: 2rem;
+  background: #f9f9f9;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.drop-zone:hover {
+  background: #f0f0ff;
+}
+
+#browse-btn, #view-btn {
+  background: #6c63ff;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin: 0.5rem;
+}
+
+#browse-btn:hover, #view-btn:hover {
+  background: #574bff;
+}
+
+/* Preview styling */
+.preview {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fafafa;
+  min-height: 150px;
+  text-align: center;
+}
+
+.preview img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-top: 0.5rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.preview iframe {
+  width: 100%;
+  height: 300px;
+  border: none;
+  margin-top: 0.5rem;
+}
+
+.preview pre {
+  text-align: left;
+  background: #eee;
+  padding: 0.5rem;
+  border-radius: 6px;
+  max-height: 200px;
+  overflow-y: auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.preview p {
+  color: #444;
+  font-size: 0.95rem;
+}
